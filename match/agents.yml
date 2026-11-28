@@ -29,3 +29,5 @@ matches:
     replace: "Be extremely concise."
   - trigger: ":num"
     replace: "Explain as a numbered list, more numbered points, but each one is simpler."
+  - trigger: ":baby"
+    replace: "Ensure the PRs are ready to merge:\n- Move all prs to review\n- Add 5 min timer\n- Wait for standard review + veria to land\n- Trigger deep review (`@PostHog review --deep`) through a comment\n- Wait for it to arrive then address/coments/resolve all comments\n- Ensure CI is green, if if not\n- Add `stamphog` label to the PR"
